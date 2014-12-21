@@ -124,4 +124,4 @@ We recommend an immediate update to version 2.0.0 of the Java Storage Client Lib
 
 We'd like to thank GitHub users mooso and MaltAlex for helping to identify this issue.
 
-- The Azure Storage Team
+Peter Marino & The Azure Storage Team
