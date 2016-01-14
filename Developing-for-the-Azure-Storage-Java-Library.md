@@ -1,5 +1,3 @@
-# Developing for the Azure Storage Java Library
-
 First, if you intend to contribute to the project, please make sure you've followed the instructions provided in the [Azure Projects Contribution Guidelines](http://azure.github.io/guidelines/). Make sure you've signed the CLA. Before you start working on a feature or substantial code contribution please discuss it with the team via a GitHub issue.
 
 ## Project Setup
