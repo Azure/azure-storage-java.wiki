@@ -7,7 +7,7 @@ Hello and welcome to V10 of the Azure Storage Java SDK! We are excited to have y
 * High level APIs such as uploading from a file concurrently have moved into the TransferManager class. These methods may trigger multiple REST API requests and include our own assumptions and optimizations. They are built for your convenience but may not suit every need. Feel free to request additional features, contribute code, or use our code as an example for your own extensions as you see fit!
 
 # V10 Details
-## URL Types
+## URL Types & Http Pipeline
 The most common types you'll work with are the XxxURL types. The methods of these types make requests against the Azure Storage Service. 
 * ServiceURL's          methods perform operations on a storage account.
    * ContainerURL's     methods perform operations on an account's container.
