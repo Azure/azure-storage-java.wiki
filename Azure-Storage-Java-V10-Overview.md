@@ -26,7 +26,7 @@ All of XxxURL's methods that make HTTP requests return rich error handling infor
 ## URL and Shared Access Signature Manipulation
 The library includes the URLParser and BlobURLParts types for deconstructing and reconstructing URLs respectively. And there are types for generating and parsing Shared Access Signature (SAS) 
 * Use the AccountSASSignatureValues type to create a SAS for a storage account
-* Use the BlobSASSignatureValues type to create a SAS for a container or blob.
+* Use the ServiceSASSignatureValues type to create a SAS for a container or blob.
 * Use the SASQueryParameters type to turn signature values in to query parameters or to parse query parameters.
 To generate a SAS, you must use the SharedKeyCredential type. 
 
